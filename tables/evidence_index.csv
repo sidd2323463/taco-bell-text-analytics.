@@ -1,0 +1,17 @@
+file,source_stage,source_cell_zero_based,source_output_zero_based,type,description
+assets/rating_distribution.png,Unit 2,6,1,original saved PNG,Rating distribution; all 200 reviews
+assets/reviews_by_month.png,Unit 2,7,0,original saved PNG,Monthly review counts; all 200 reviews
+assets/review_length.png,Unit 2,8,1,original saved PNG,Word counts; 124 written comments
+assets/top_words.png,Unit 2,11,0,original saved PNG,Bag-of-words token counts; 124 written comments
+assets/word_presence_heatmap.png,Unit 2,13,0,original saved PNG,Substring presence by anonymized review row
+assets/textblob_sentiment.png,Unit 2,15,1,original saved PNG,TextBlob polarity; 124 written comments
+assets/entities_by_category_provisional.png,Unit 3,18,1,original saved PNG,"Historical entity distribution; pre-cleaning snapshot, provisional"
+assets/vader_negative.png,Unit 4,6,1,original saved PNG,VADER negative language share
+assets/vader_positive.png,Unit 4,6,2,original saved PNG,VADER positive language share
+assets/vader_neutral.png,Unit 4,6,3,original saved PNG,VADER neutral language share
+assets/vader_compound.png,Unit 4,6,4,original saved PNG,VADER compound sentiment
+assets/positive_vs_negative.png,Unit 4,10,0,original saved PNG,VADER positive and negative language shares
+assets/positive_vs_neutral.png,Unit 4,10,1,original saved PNG,VADER positive and neutral language shares
+assets/negative_vs_neutral.png,Unit 4,10,2,original saved PNG,VADER negative and neutral language shares
+assets/sentiment_by_rating.png,Unit 4,13,1,original saved PNG,VADER compound sentiment by star rating
+assets/rag_sentiment_distribution.png,Unit 7,26,0,original saved PNG,Later saved VADER histogram with density curve

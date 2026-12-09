@@ -1,0 +1,16 @@
+metric,value,denominator_or_scope
+collected_reviews,200,all reviews
+sample_mean_stars,3.245,200 reviews
+written_comments,124,200 reviews
+rating_only_reviews,76,200 reviews
+written_comment_fraction,0.62,200 reviews
+mean_words,46.862903,124 written comments
+median_words,32,124 written comments
+min_words,2,124 written comments
+max_words,261,124 written comments
+mean_textblob_polarity,0.12024304349347015,124 written comments
+mean_vader_compound,0.141873,124 written comments; rounded saved describe output
+spearman_sentiment_rating,0.61,124 written comments; rounded saved output
+wait_or_time_keyword_matches,24,124 written comments
+listing_rating_at_collection,3.6,listing snapshot; separate from sample
+listing_review_count_at_collection,1670,listing snapshot; separate from sample

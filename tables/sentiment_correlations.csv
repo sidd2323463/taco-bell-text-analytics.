@@ -1,0 +1,5 @@
+,sentiment_neg,sentiment_neu,sentiment_pos,sentiment_compound
+sentiment_neg,1.00,-0.43,-0.40,-0.60
+sentiment_neu,-0.43,1.00,-0.66,-0.18
+sentiment_pos,-0.40,-0.66,1.00,0.68
+sentiment_compound,-0.60,-0.18,0.68,1.00

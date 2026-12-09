@@ -1,0 +1,10 @@
+subset,theme,top_words
+all,1,"bad, location, rude, still, made, 25, said, asked"
+all,2,"always, friendly, customer, drive, thru, time, go, staff"
+all,3,"tacos, right, got, cheese, asked, meat, ordered, go"
+negative_37,1,"bad, damn, worse, staff, old, terrible, always, employees"
+negative_37,2,"asked, got, cut, rude, called, forget, uber, hard"
+negative_37,3,"disgrace, tacos, made, napkins, bells, comment, needs, shut"
+positive_37,1,"always, customer, location, damn, price, yummy, reasonable, affordable"
+positive_37,2,"always, foodis, burrito, made, thru, drive, fresh, staff"
+positive_37,3,"go, favorite, ty, genuinely, customer, coming, [name removed], point"

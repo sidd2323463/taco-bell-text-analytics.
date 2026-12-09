@@ -1,0 +1,3 @@
+group,original_words_mean,textrank_words_mean,pegasus_words_mean
+Highest,71.0,25.0,13.0
+Lowest,166.0,26.0,13.0
